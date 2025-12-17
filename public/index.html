@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mood Recipe App</title>
+    <script src="/script.js" defer></script>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+</head>
+<body class="bg-gray-100 flex flex-col items-center h-screen">
+
+    <div class="max-w-lg p-8 bg-white shadow-md rounded mt-20">
+        <h1 class="text-2xl font-bold text-gray-800 mb-4">Mood-Based Recipe Finder</h1>
+        <label for="mood" class="text-gray-700">Select Your Mood:</label>
+        <select id="mood" class="w-full p-2 border rounded mt-2 mb-4">
+            <option value="Happy">Happy</option>
+            <option value="Sad">Sad</option>
+            <option value="Excited">Excited</option>
+            <option value="Tired">Tired</option>
+        </select>
+        <button id="get-recipe" class="w-full bg-blue-500 text-white p-2 rounded hover:bg-blue-600">Get Recipe</button>
+        <p id="recipe" class="text-gray-800 font-medium mt-4"></p>
+        <button id="new-recipe" class="w-full bg-gray-300 text-gray-800 p-2 rounded mt-4 hover:bg-gray-400 hidden">New Recipe</button>
+    </div>
+
+</body>
+</html>
